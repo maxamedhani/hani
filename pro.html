@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VisaApply SPA</title>
+  <link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <h3>VisaApply</h3>
+  <ul>
+    <li><a href="#" data-page="home">Home</a></li>
+    <li><a href="#" data-page="about">About</a></li>
+    <li><a href="#" data-page="services">Services</a></li>
+    <li><a href="#" data-page="contact">Contact</a></li>
+    <li><a href="#" class="cta" data-page="apply">Apply</a></li>
+  </ul>
+</nav>
+
+<!-- Pages -->
+<section id="home" class="page active fade">
+  <h1>Welcome to VisaApply</h1>
+  <p>Fast • Secure • Trusted</p>
+  <button class="btn" data-page="apply">Start Application</button>
+</section>
+
+<section id="about" class="page fade">
+  <h2>About Us</h2>
+  <p>We help you apply for visas easily and securely.</p>
+</section>
+
+<section id="services" class="page fade">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Tourist Visa</li>
+    <li>Student Visa</li>
+    <li>Work Visa</li>
+    <li>Business Visa</li>
+  </ul>
+</section>
+
+<section id="contact" class="page fade">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send</button>
+  </form>
+</section>
+
+<section id="apply" class="page fade">
+  <h2>Visa Application</h2>
+  <form id="applyForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Passport Number" required>
+    <input type="text" placeholder="Destination Country" required>
+    <button type="select" class="country"required></button>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+</section>
+<script src="pro.js"></script>
+</body>
+</html>
+
